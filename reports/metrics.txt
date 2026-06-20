@@ -1,0 +1,52 @@
+
+================================
+Logistic Regression
+================================
+
+Accuracy: 0.2406
+Precision: 0.2234
+Recall: 0.7513
+F1 Score: 0.3444
+ROC-AUC: 0.3677
+
+Confusion Matrix:
+[[ 58 977]
+ [ 93 281]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       False       0.38      0.06      0.10      1035
+        True       0.22      0.75      0.34       374
+
+    accuracy                           0.24      1409
+   macro avg       0.30      0.40      0.22      1409
+weighted avg       0.34      0.24      0.16      1409
+
+
+
+================================
+Random Forest
+================================
+
+Accuracy: 0.7339
+Precision: 0.3333
+Recall: 0.0027
+F1 Score: 0.0053
+ROC-AUC: 0.7454
+
+Confusion Matrix:
+[[1033    2]
+ [ 373    1]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       False       0.73      1.00      0.85      1035
+        True       0.33      0.00      0.01       374
+
+    accuracy                           0.73      1409
+   macro avg       0.53      0.50      0.43      1409
+weighted avg       0.63      0.73      0.62      1409
+
+
